@@ -1,4 +1,6 @@
 from django.urls import path
+from .views import ContactMessageCreateView
 
-# Contact URLs — populated in STEP 8
-urlpatterns = []
+urlpatterns = [
+    path('', ContactMessageCreateView.as_view(), name='contact-create'),
+]
