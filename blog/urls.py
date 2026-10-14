@@ -1,4 +1,9 @@
-from django.urls import path
+from rest_framework.routers import DefaultRouter
+from .views import CategoryViewSet, TagViewSet, PostViewSet
 
-# Blog URLs — populated in STEP 7
-urlpatterns = []
+router = DefaultRouter()
+router.register(r'categories', CategoryViewSet, basename='category')
+router.register(r'tags', TagViewSet, basename='tag')
+router.register(r'posts', PostViewSet, basename='post')
+
+urlpatterns = router.urls
