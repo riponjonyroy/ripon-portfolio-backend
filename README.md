@@ -150,7 +150,7 @@ All list endpoints support page-based pagination (`?page=N`, default page size: 
 ### 1. Clone
 
 ```bash
-git clone https://github.com/ripon-jony-roy/ripon-portfolio-backend.git
+git clone https://github.com/riponjonyroy/ripon-portfolio-backend.git
 cd ripon-portfolio-backend
 ```
 
